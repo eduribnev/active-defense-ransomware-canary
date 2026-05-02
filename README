@@ -1,0 +1,22 @@
+# Active Defense System: Ransomware Mitigation (Canary Files)
+
+Este projeto demonstra a implementação de uma estratégia de **Defesa Ativa** contra Ransomwares, focada em detecção precoce e resposta automatizada de mitigação.
+
+## 🛡️ Funcionalidades
+- **Monitoramento em Tempo Real:** Utiliza a biblioteca `watchdog` para observar modificações em diretórios críticos.
+- **Canary Files:** Implantação de iscas estratégicas para identificar processos maliciosos.
+- **Integridade SHA-256:** Validação rigorosa de arquivos para evitar falsos positivos.
+- **Lockdown Protocol:** Desativação automática da interface de rede do host infectado via comandos de infraestrutura Windows.
+
+## 🛠️ Tecnologias
+- Python 3.x
+- Bibliotecas: `watchdog`, `hashlib`
+- SO: Windows (Integração com comandos `netsh`)
+
+## 🚀 Como testar
+1. Execute o `canary_deploy.py` para criar as iscas.
+2. Inicie o monitoramento com `canary_monitor.py`.
+3. Simule uma alteração no arquivo isca para observar o isolamento da rede.
+
+---
+*Projeto desenvolvido para o blog "Criptografando Ideias" por Eduardo Neves.*
